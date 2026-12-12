@@ -1,6 +1,6 @@
 # Tehran Cinema Atlas
 
-[Explore the Digital Museum](https://shabnamkf.github.io/tehran-cinema-atlas/)
+[Explore the Digital Museum](https://shabnam-kishanifarahani.github.io/tehran-cinema-atlas/)
 
 Tehran Cinema Atlas is a digital museum of Iranian film and television locations in Tehran. Conceived as a living museum without walls, it treats the city itself as the collection, bringing together film frames, present-day photographs, geographical evidence, historical context and practical visitor information. Visitors can explore the museum online, prepare for a visit and discover the original filming locations across the city.
 
